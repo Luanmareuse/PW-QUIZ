@@ -1,0 +1,9 @@
+Luan|10
+Matheus|7
+Matheus|9
+Julio|2
+Luan|5
+Nicolas|1
+Guilherme|8
+Gustavo|6
+Lucas|4
